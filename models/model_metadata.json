@@ -1,0 +1,44 @@
+{
+  "feature_names": [
+    "GENDER",
+    "AGE",
+    "SMOKING",
+    "YELLOW_FINGERS",
+    "ANXIETY",
+    "PEER_PRESSURE",
+    "CHRONIC_DISEASE",
+    "FATIGUE",
+    "ALLERGY",
+    "WHEEZING",
+    "ALCOHOL_CONSUMING",
+    "COUGHING",
+    "SHORTNESS_OF_BREATH",
+    "SWALLOWING_DIFFICULTY",
+    "CHEST_PAIN"
+  ],
+  "decision_threshold": 0.6268121004104614,
+  "scale_pos_weight": 0.15789473684210525,
+  "test_metrics": {
+    "model": "XGBoost (threshold=0.627)",
+    "accuracy": 0.9285714285714286,
+    "roc_auc": 0.9505208333333333,
+    "positive_class": {
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1": 0.9565217391304348
+    },
+    "negative_class": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    "confusion_matrix": {
+      "true_negative": 8,
+      "false_positive": 0,
+      "false_negative": 4,
+      "true_positive": 44
+    }
+  },
+  "random_state": 42,
+  "notes": "Trained on 276-row cleaned lung cancer survey dataset. Small sample size -- treat metrics as indicative, not production-grade."
+}

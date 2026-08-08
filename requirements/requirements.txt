@@ -1,0 +1,15 @@
+# Cancer Risk Triage Tool — Backend Dependencies
+# Install: pip install -r requirements.txt
+
+# ML & Data
+scikit-learn
+xgboost
+shap
+joblib
+numpy
+pandas
+
+# API
+fastapi
+uvicorn[standard]
+pydantic

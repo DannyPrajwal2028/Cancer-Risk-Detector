@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Node / React (Frontend)
+node_modules/
+dist/
+.npm/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+~$*
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large datasets and models (Optional: You can remove these if you WANT to push them, 
+# but GitHub has a 100MB file limit. Your 10k row dataset and models are small enough to push,
+# so they are NOT ignored here, but we ignore temp files).
+*.log

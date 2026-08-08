@@ -1,0 +1,60 @@
+{
+    "feature_names": [
+        "GENDER",
+        "AGE",
+        "SMOKING",
+        "ALCOHOL",
+        "FAMILY_HISTORY",
+        "FATIGUE",
+        "WEIGHT_LOSS",
+        "PERSISTENT_COUGH",
+        "SHORTNESS_OF_BREATH",
+        "CHEST_PAIN",
+        "SKIN_LESION",
+        "BREAST_LUMP",
+        "NIPPLE_CHANGES",
+        "BOWEL_CHANGES",
+        "BLOOD_IN_STOOL",
+        "URINATION_DIFFICULTY",
+        "BLOOD_IN_URINE"
+    ],
+    "target_names": [
+        "TARGET_LUNG",
+        "TARGET_SKIN",
+        "TARGET_BREAST",
+        "TARGET_COLON",
+        "TARGET_PROSTATE"
+    ],
+    "test_metrics": {
+        "TARGET_LUNG": {
+            "accuracy": 0.976,
+            "roc_auc": 0.9977,
+            "recall": 0.9651,
+            "precision": 0.8646
+        },
+        "TARGET_SKIN": {
+            "accuracy": 0.9965,
+            "roc_auc": 0.998,
+            "recall": 0.9675,
+            "precision": 0.9868
+        },
+        "TARGET_BREAST": {
+            "accuracy": 0.9825,
+            "roc_auc": 0.9989,
+            "recall": 0.9718,
+            "precision": 0.8771
+        },
+        "TARGET_COLON": {
+            "accuracy": 0.9635,
+            "roc_auc": 0.9909,
+            "recall": 0.8581,
+            "precision": 0.7095
+        },
+        "TARGET_PROSTATE": {
+            "accuracy": 0.9735,
+            "roc_auc": 0.9954,
+            "recall": 0.9589,
+            "precision": 0.7487
+        }
+    }
+}
