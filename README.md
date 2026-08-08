@@ -302,9 +302,6 @@ This is a college project, but feedback and suggestions are always welcome! Feel
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
